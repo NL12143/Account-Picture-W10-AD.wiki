@@ -1,4 +1,3 @@
-# References for Account-Picture-W10-AD wiki
 
 ## Get Active Directory pictures in Windows 10
 http://blog.jocha.se/tech/ad-user-pictures-in-windows-10
